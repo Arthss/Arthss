@@ -49,12 +49,14 @@ Atualmente atuo na **Technolog**, desenvolvendo sistemas internos do zero até a
 ### 🌐 Onde me encontrar
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/seu-perfil](https://www.linkedin.com/in/arths1428/" target="_blank">
+  <a href="https://www.linkedin.com/in/arths1428/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
+  
   <a href="mailto:arthureduardo355@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+  
   <a href="https://www.instagram.com/arths_14" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
   </a>
